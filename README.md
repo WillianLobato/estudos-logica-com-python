@@ -1,3 +1,7 @@
+![Python Syntax Check](https://github.com/WillianLobato/estudos-logica-com-python/actions/workflows/python-check.yml/badge.svg)
+
+> **Diferencial técnico deste fork:** Configurado com fluxo de **Issues, Pull Requests e Integração Contínua (CI) via GitHub Actions** para validação automática de sintaxe dos scripts Python.
+
 # Lógica de Programação 
 
 Este repositório tem como objetivo compartilhar um pouco dos meus estudos de lógica de programação utilizando o Python. No momento, vou passar por algumas informações introdutórias sobre, mas, deixarei um link com a história e detalhes sobre a mesma. 
